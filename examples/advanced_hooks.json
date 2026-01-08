@@ -1,0 +1,29 @@
+{
+  "hooks": [
+    {
+      "type": "notification",
+      "matcher": { "event": "permission_prompt" },
+      "command": "~/.claude/hooks/utils/tts/kokoro_tts_hook.py --voice professional"
+    },
+    {
+      "type": "notification",
+      "matcher": { "event": "idle_prompt" },
+      "command": "~/.claude/hooks/utils/tts/kokoro_tts_hook.py --voice gentle_blend"
+    },
+    {
+      "type": "notification",
+      "matcher": { "event": "auth_success" },
+      "command": "~/.claude/hooks/utils/tts/kokoro_tts_hook.py --voice narrator"
+    },
+    {
+      "type": "notification",
+      "matcher": { "event": "elicitation_dialog" },
+      "command": "~/.claude/hooks/utils/tts/kokoro_tts_hook.py --voice am_adam"
+    },
+    {
+      "type": "notification",
+      "matcher": "",
+      "command": "~/.claude/hooks/utils/tts/kokoro_tts_hook.py --voice bf_isabella"
+    }
+  ]
+}

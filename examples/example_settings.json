@@ -1,0 +1,9 @@
+{
+  "hooks": [
+    {
+      "type": "notification",
+      "matcher": "",
+      "command": "~/.claude/hooks/utils/tts/kokoro_tts_hook.py --voice bf_isabella"
+    }
+  ]
+}
